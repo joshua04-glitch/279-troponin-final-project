@@ -20,7 +20,7 @@ RCSB Protein Data Bank structures:
 - 1MXL: https://www.rcsb.org/structure/1MXL
 
 Each structure contains 40 NMR conformers.
-The original PDB files are included in data/.
+The original PDB files are included in `data/`.
 To download the data again:
 ```bash
     python download_data.py
