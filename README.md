@@ -18,6 +18,7 @@ RCSB Protein Data Bank structures:
 - 1SPY: https://www.rcsb.org/structure/1SPY
 - 1AP4: https://www.rcsb.org/structure/1AP4
 - 1MXL: https://www.rcsb.org/structure/1MXL
+
 Each structure contains 40 NMR conformers.
 The original PDB files are included in data/.
 To download the data again:
@@ -48,6 +49,8 @@ Representative models:
 - 1SPY: model 36, chain A
 - 1AP4: model 23, chain A
 - 1MXL: model 20, chain C
+
+Return to the terminal with the Conda environment activated and run:
 
 ```bash
     python combine_figures.py
